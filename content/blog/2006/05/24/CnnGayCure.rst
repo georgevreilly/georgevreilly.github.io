@@ -27,7 +27,8 @@ bisexual rather than gay. In other words, they're no more than\-5 on the
     :target: http://www2.hu-berlin.de/sexology/ATLAS_EN/html/homosexual_intercourse.html
 
 And `I'm not the only one
-<http://www.religioustolerance.org/hom_ads.htm>`_.
+<https://web.archive.org/web/20060716120727/http://www.religioustolerance.org/hom_ads.htm>`_.
+
 
 .. _permalink:
     /blog/2006/05/24/CNNOnGayCureQuacks.html
