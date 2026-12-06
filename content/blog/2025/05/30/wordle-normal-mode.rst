@@ -1,6 +1,6 @@
 ---
 title: "Wordle on Normal Mode"
-# date: "2025-05-30"
+date: "2025-05-30"
 permalink: "/blog/2025/05/30/WordleOnNormalMode.html"
 tags: [python, wordle]
 ---

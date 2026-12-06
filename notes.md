@@ -3,8 +3,11 @@
 To create a fresh virtualenv.
 
 ```bash
-python3 -m venv ./venv
+pyenv install 3.11.18
+pyenv virtualenv 3.11.18 gvrblog311
 ```
+
+PyYAML cython issues: see https://stackoverflow.com/a/77491847/6364
 
 Use the version of Acrylamid in `~/src/acrylamid`.
 
